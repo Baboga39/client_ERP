@@ -1,0 +1,171 @@
+{
+  "employeeForm": {
+    "employeeCode": "Mã nhân viên",
+    "fullName": "Họ và tên",
+    "email": "Email",
+    "gender": "Giới tính",
+    "male": "Nam",
+    "female": "Nữ",
+    "birthDate": "Ngày sinh",
+    "phone": "Số điện thoại",
+    "permanentAddress": "Địa chỉ thường trú",
+    "temporaryAddress": "Địa chỉ tạm trú",
+    "department": "Phòng ban",
+    "position": "Chức vụ",
+    "joinDate": "Ngày vào làm",
+    "contractType": "Loại hợp đồng",
+    "status": "Trạng thái",
+    "statusOptions": {
+      "working": "Đang làm việc",
+      "resigned": "Đã nghỉ việc",
+      "onLeave": "Đang nghỉ phép"
+    },
+    "contracts": {
+      "permanent": "Hợp đồng chính thức",
+      "probation": "Hợp đồng thử việc",
+      "temporary": "Hợp đồng thời vụ"
+    },
+    "departments": {
+      "it": "Công nghệ thông tin",
+      "hr": "Nhân sự",
+      "accounting": "Kế toán",
+      "marketing": "Marketing",
+      "sales": "Kinh doanh"
+    },
+    "placeholders": {
+      "employeeCode": "VD: EMP00001",
+      "fullName": "Nhập họ và tên",
+      "email": "ví dụ: email@congty.com",
+      "phone": "VD: 0987654321",
+      "permanentAddress": "Nhập địa chỉ thường trú",
+      "temporaryAddress": "Nhập địa chỉ tạm trú (có thể giống thường trú)",
+      "position": "VD: Quản lý, Nhân viên, Chuyên viên..."
+    },
+    "validation": {
+      "employeeCode": "Mã nhân viên gồm 3 chữ in hoa + 5 số (VD: EMP00001)",
+      "fullName": "Họ và tên phải có ít nhất 2 ký tự",
+      "email": "Định dạng email không hợp lệ",
+      "birthDate": "Ngày sinh không được lớn hơn hôm nay",
+      "phone": "Số điện thoại phải từ 10 đến 11 chữ số",
+      "joinDate": "Ngày vào làm không được lớn hơn hôm nay"
+    }
+  },
+  "page": {
+    "employeeManagement": "Quản lý nhân viên",
+    "manageEmployeeTitle": "Quản lý thông tin và hồ sơ nhân viên"
+  },
+  "titles": {
+    "employeeList": "Danh sách nhân viên"
+  },
+  "buttons": {
+    "refresh": "Làm mới",
+    "excel": "Xuất Excel",
+    "pdf": "Xuất PDF",
+    "deleteSelected": "Xóa đã chọn ({{count}})",
+    "addEmployee": "Thêm nhân viên",
+    "update": "Cập nhật",
+    "save": "Lưu",
+    "retry": "Thử lại"
+  },
+  "form": {
+    "addEmployee": "Thêm nhân viên mới",
+    "editEmployee": "Chỉnh sửa thông tin nhân viên",
+    "viewEmployee": "Chi tiết nhân viên"
+  },
+  "dialogs": {
+    "deleteConfirmation": "Xác nhận xóa",
+    "deleteEmployee": "Bạn có chắc muốn xóa nhân viên {{name}}?",
+    "deleteMultiple": "Bạn có chắc muốn xóa {{count}} nhân viên đã chọn?"
+  },
+  "messages": {
+    "deletedSuccess": "Xóa thành công",
+    "deleteFailed": "Xóa thất bại",
+    "deleteError": "Lỗi khi xóa",
+    "savedSuccess": "Lưu thành công",
+    "saveFailed": "Lưu thất bại",
+    "saveError": "Lỗi kết nối khi lưu",
+    "refreshing": "Đang làm mới dữ liệu...",
+    "exportSuccess": "Xuất file {{type}} thành công",
+    "loading": "Đang tải danh sách nhân viên...",
+    "errorLoading": "Lỗi tải dữ liệu",
+    "registrationSuccess": "Đăng ký nhân viên thành công",
+    "updateSuccess": "Cập nhật nhân viên thành công",
+    "registrationFailed": "Đăng ký nhân viên thất bại",
+    "deleteSuccess": "Xóa nhân viên thành công"
+  },
+  "stats": {
+    "totalEmployees": "Tổng số nhân viên",
+    "totalEmployeesDesc": "Tổng số nhân viên trong hệ thống",
+    "currentlyWorking": "Đang làm việc",
+    "currentlyWorkingDesc": "Nhân viên đang hoạt động",
+    "resigned": "Đã nghỉ việc",
+    "resignedDesc": "Nhân viên đã nghỉ",
+    "newHires": "Tuyển mới tháng này",
+    "newHiresDesc": "Nhân viên được tuyển trong tháng",
+    "trendFixed": "{{percent}} so với tháng trước",
+    "trendPercent": "{{percent}}% trên tổng số",
+    "none": "Không có",
+    "goodGrowth": "Tăng trưởng tốt",
+    "noNewHires": "Không có tuyển mới"
+  },
+  "switchLanguage": "Ngôn ngữ",
+  "changeTheme": "Đổi giao diện",
+  "chooseTheme": "Chọn giao diện",
+  "welcome": "Chào mừng trở lại 👋",
+  "haveProductiveDay": "Chúc bạn một ngày làm việc hiệu quả!",
+  "profileSettings": "Cài đặt tài khoản",
+  "changePassword": "Đổi mật khẩu",
+  "signOut": "Đăng xuất",
+  "notification": "Thông báo",
+  "adminUser": "Quản trị viên",
+  "historyModal": {
+    "title": "Lịch sử thay đổi",
+    "filters": {
+      "actionType": "Loại hành động",
+      "allActions": "Tất cả hành động",
+      "fromDate": "Từ ngày",
+      "toDate": "Đến ngày",
+      "executor": "Người thực hiện",
+      "placeholders": {
+        "executor": "Nhập tên người thực hiện..."
+      }
+    },
+    "buttons": {
+      "close": "Đóng"
+    },
+    "messages": {
+      "loading": "Đang tải lịch sử...",
+      "error": "Lỗi khi tải lịch sử",
+      "noData": "Không có dữ liệu lịch sử",
+      "system": "Hệ thống",
+      "showingItems": "Hiển thị {{count}} mục"
+    },
+    "changes": {
+      "added": "Thêm",
+      "modified": "Chỉnh sửa",
+      "removed": "Xóa",
+      "oldValue": "Giá trị cũ",
+      "newValue": "Giá trị mới",
+      "noData": "Không có dữ liệu"
+    },
+    "values": {
+      "active": "Hoạt động",
+      "inactive": "Ngừng hoạt động"
+    },
+    "fields": {
+      "employeeCode": "Mã nhân viên",
+      "fullName": "Họ và tên",
+      "email": "Email",
+      "gender": "Giới tính",
+      "birthDate": "Ngày sinh",
+      "phone": "Số điện thoại",
+      "permanentAddress": "Địa chỉ thường trú",
+      "temporaryAddress": "Địa chỉ tạm trú",
+      "department": "Phòng ban",
+      "position": "Chức vụ",
+      "joinDate": "Ngày vào làm",
+      "contractType": "Loại hợp đồng",
+      "status": "Trạng thái"
+    }
+  }
+}

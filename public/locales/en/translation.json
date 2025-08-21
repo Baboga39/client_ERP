@@ -1,0 +1,173 @@
+{
+  "employeeForm": {
+    "employeeCode": "Employee Code",
+    "fullName": "Full Name",
+    "email": "Email",
+    "gender": "Gender",
+    "male": "Male",
+    "female": "Female",
+    "birthDate": "Date of Birth",
+    "phone": "Phone Number",
+    "permanentAddress": "Permanent Address",
+    "temporaryAddress": "Temporary Address",
+    "department": "Department",
+    "position": "Position",
+    "joinDate": "Join Date",
+    "contractType": "Contract Type",
+    "status": "Status",
+    "statusOptions": {
+      "working": "Working",
+      "resigned": "Resigned",
+      "onLeave": "On Leave",
+      "active": "Active"
+    },
+    "contracts": {
+      "permanent": "Permanent Contract",
+      "probation": "Probation Contract",
+      "temporary": "Temporary Contract",
+      "fullTime": "Full-time"
+    },
+    "departments": {
+      "it": "Information Technology",
+      "hr": "Human Resources",
+      "accounting": "Accounting",
+      "marketing": "Marketing",
+      "sales": "Sales"
+    },
+    "placeholders": {
+      "employeeCode": "e.g., EMP00001",
+      "fullName": "Enter full name",
+      "email": "example@company.com",
+      "phone": "e.g., 0987654321",
+      "permanentAddress": "Enter permanent address",
+      "temporaryAddress": "Enter temporary address (can be same)",
+      "position": "e.g., Manager, Staff, Specialist..."
+    },
+    "validation": {
+      "employeeCode": "Employee code must be 3 uppercase letters + 5 digits",
+      "fullName": "Full name must be at least 2 characters",
+      "email": "Invalid email format",
+      "birthDate": "Date of birth cannot be in the future",
+      "phone": "Phone must be 10 to 11 digits",
+      "joinDate": "Join date cannot be in the future"
+    }
+  },
+  "page": {
+    "employeeManagement": "Employee Management",
+    "manageEmployeeTitle": "Manage employee information and personal profiles"
+  },
+  "titles": {
+    "employeeList": "Employee List"
+  },
+  "buttons": {
+    "refresh": "Refresh",
+    "excel": "Excel",
+    "pdf": "PDF",
+    "deleteSelected": "Delete ({{count}})",
+    "addEmployee": "Add",
+    "update": "Update",
+    "save": "Save",
+    "retry": "Retry"
+  },
+  "form": {
+    "addEmployee": "Add New Employee",
+    "editEmployee": "Edit Employee Information",
+    "viewEmployee": "Employee Details"
+  },
+  "dialogs": {
+    "deleteConfirmation": "Delete Confirmation",
+    "deleteEmployee": "Are you sure you want to delete employee {{name}}?",
+    "deleteMultiple": "Confirm deletion of {{count}} selected employee(s)?"
+  },
+  "messages": {
+    "deletedSuccess": "Successfully deleted",
+    "deleteFailed": "Delete failed",
+    "deleteError": "Error while deleting",
+    "savedSuccess": "Saved successfully",
+    "saveFailed": "Save failed",
+    "saveError": "Connection error while saving",
+    "refreshing": "Refreshing data...",
+    "exportSuccess": "Export {{type}} file successfully",
+    "loading": "Loading employee list...",
+    "errorLoading": "Error loading data",
+    "registrationSuccess": "Employee registration successful",
+    "updateSuccess": "Employee updated successfully",
+    "registrationFailed": "Employee registration failed",
+    "deleteSuccess": "Employee deleted successfully"
+  },
+  "stats": {
+    "totalEmployees": "Total Employees",
+    "totalEmployeesDesc": "Total number of employees in the system",
+    "currentlyWorking": "Currently Working",
+    "currentlyWorkingDesc": "Employees currently active",
+    "resigned": "Resigned",
+    "resignedDesc": "Employees who have resigned",
+    "newHires": "New Hires This Month",
+    "newHiresDesc": "Employees hired this month",
+    "trendFixed": "{{percent}} compared to last month",
+    "trendPercent": "{{percent}}% of total",
+    "none": "None",
+    "goodGrowth": "Good growth",
+    "noNewHires": "No new hires"
+  },
+  "historyModal": {
+    "title": "Change History",
+    "filters": {
+      "actionType": "Action Type",
+      "allActions": "All Actions",
+      "fromDate": "From Date",
+      "toDate": "To Date",
+      "executor": "Executor",
+      "placeholders": {
+        "executor": "Enter executor name..."
+      }
+    },
+    "buttons": {
+      "close": "Close"
+    },
+    "messages": {
+      "loading": "Loading history...",
+      "error": "Error while loading history",
+      "noData": "No history data available",
+      "system": "System",
+      "showingItems": "Showing {{count}} items"
+    },
+    "changes": {
+      "added": "Added",
+      "modified": "Modified",
+      "removed": "Removed",
+      "oldValue": "Old Value",
+      "newValue": "New Value",
+      "noData": "No Data"
+    },
+    "values": {
+      "active": "Active",
+      "inactive": "Inactive"
+    },
+    "fields": {
+      "employeeCode": "Employee Code",
+      "fullName": "Full Name",
+      "email": "Email",
+      "gender": "Gender",
+      "birthDate": "Date of Birth",
+      "phone": "Phone Number",
+      "permanentAddress": "Permanent Address",
+      "temporaryAddress": "Temporary Address",
+      "department": "Department",
+      "position": "Position",
+      "joinDate": "Join Date",
+      "contractType": "Contract Type",
+      "status": "Status"
+    }
+  },
+  "switchLanguage": "Language",
+  "changeTheme": "Change Theme",
+  "chooseTheme": "Choose Theme",
+  "welcome": "Welcome back 👋",
+  "haveProductiveDay": "Have a productive day!",
+  "profileSettings": "Profile Settings",
+  "changePassword": "Change Password",
+  "signOut": "Sign Out",
+  "notification": "Notifications",
+  "administrator": "Administrator"
+}
